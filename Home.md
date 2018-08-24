@@ -9,3 +9,6 @@ sudo apt-get update
 sudo apt-get upgrade
 
 使用 software updater 更新
+
+./samples/_output/bin/api/camera_a
+./samples/_output/bin/api/get_depth_with_region
